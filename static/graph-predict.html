@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Graph with predictions</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/static/css/style-new.css">
+</head>
+
+<body id="overlay">
+    <!-- Note that the above canvas will reisze itself to fill screen, but leave some space below. -->
+    <div id="buttons" style="margin-top: 5%;">
+        <canvas id="myChart" width="400" height="300"></canvas>
+        <script src="/static/scripts/play.js"></script>
+        <button style="font-size: 18px;" , onclick="settingsPrompt()">
+            <i class="fa fa-solid fa-sliders"></i> Max samples to display</button>
+        <button style="font-size: 18px;" , onclick="home()">
+            <i class="fa fa-solid fa-home"></i> Home</button>
+        <button id="modelButton" style="font-size: 18px;" onclick="home()">
+            <i class="fa fa-solid fa-hexagon-nodes"></i> Current model:
+        </button>
+
+        <br><br>
+        <label class="container">Strength
+            <input type="checkbox" id="strength">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">Attention
+            <input type="checkbox" id="attention">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">Meditation
+            <input type="checkbox" id="meditation">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">Delta
+            <input type="checkbox" id="delta">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">Theta
+            <input type="checkbox" id="theta">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">Low Alpha
+            <input type="checkbox" id="low_alpha">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">High Alpha
+            <input type="checkbox" id="high_alpha">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">Low Beta
+            <input type="checkbox" id="low_beta">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">High Beta
+            <input type="checkbox" id="high_beta">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">Low Gamma
+            <input type="checkbox" id="low_gamma">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">High Gamma
+            <input type="checkbox" id="high_gamma">
+            <span class="checkmark"></span>
+        </label>
+        <br><br>
+        <label class="container">Prediction 1
+            <input type="checkbox" checked id="predict_1">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">Prediction 2
+            <input type="checkbox" checked id="predict_2">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">Prediction 3
+            <input type="checkbox" id="predict_3">
+            <span class="checkmark"></span>
+        </label>
+        <label class="container">Prediction 4
+            <input type="checkbox" id="predict_4">
+            <span class="checkmark"></span>
+        </label>
+    </div>
+</body>
+
+</html>

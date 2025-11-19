@@ -1,0 +1,6 @@
+csv_output = "default.csv"
+headset_port = 4120
+headset_ip = "10.120.46.162"
+shocker_id = "019a4d2f-5b2b-7f86-ac53-bf054688ecd7"
+onnx_path = "400-sample-myself.onnx"
+generate_fake_data = false
